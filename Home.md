@@ -87,7 +87,7 @@ import (
 )
 ```
 
-4. build your application and after that, go to http://localhost:8080/swagger/index.html ,you to see your Swagger UI.
+4. build your application and after that, go to http://localhost:3001/swagger/index.html ,you to see your Swagger UI.
 
 5. The full code and folder relatives here:
 
